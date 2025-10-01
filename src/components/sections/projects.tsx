@@ -10,7 +10,7 @@ const projects = [
   {
     title: 'Real-time Chat App',
     description: 'A web-based chat application that enables users to communicate in real-time through public and private channels, featuring typing indicators and online statuses.',
-    image: 'https://picsum.photos/seed/ai-chat/600/400',
+    image: 'https://img.freepik.com/premium-photo/programmer-woman-coding-computer-coder-girl_1168123-42920.jpg',
     imageHint: 'artificial intelligence',
     technologies: ['WebSocket', 'Java', 'React', 'Redis', 'Tailwind CSS'],
     link: 'https://conversa-ai-f0159c51.base44.app/',
