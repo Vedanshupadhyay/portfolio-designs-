@@ -11,7 +11,7 @@ import { Input } from '../ui/input';
 import { Textarea } from '../ui/textarea';
 import { useToast } from '@/hooks/use-toast';
 import { Card, CardContent, CardHeader, CardTitle, CardDescription } from '../ui/card';
-import { Mail, Send, Loader2 } from 'lucide-react';
+import { Mail, Send, Loader2, Linkedin } from 'lucide-react';
 import { saveContactMessage } from '@/app/actions';
 import { useState } from 'react';
 
@@ -66,6 +66,18 @@ export default function Contact() {
         <p className="max-w-2xl mx-auto text-center text-muted-foreground mb-12">
           Have a project in mind or just want to say hello? I'd love to hear from you.
         </p>
+
+        <div className="flex justify-center items-center gap-8 mb-12 flex-wrap">
+          <a href="mailto:ru20567@gmail.com" className="flex items-center gap-2 text-muted-foreground hover:text-primary transition-colors">
+            <Mail className="w-5 h-5" />
+            <span>ru20567@gmail.com</span>
+          </a>
+          <a href="https://www.linkedin.com/in/vedansh-upadhyay-b8b17b326" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 text-muted-foreground hover:text-primary transition-colors">
+            <Linkedin className="w-5 h-5" />
+            <span>LinkedIn Profile</span>
+          </a>
+        </div>
+        
         <Card className="max-w-2xl mx-auto shadow-xl shadow-primary/10">
           <CardHeader>
             <CardTitle className="flex items-center gap-2">
