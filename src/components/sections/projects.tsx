@@ -1,8 +1,10 @@
 
 import Image from 'next/image';
+import Link from 'next/link';
 import AnimatedSection from '../animated-section';
 import { Card, CardContent, CardHeader, CardTitle, CardDescription } from '../ui/card';
 import { Badge } from '../ui/badge';
+import { ArrowUpRight } from 'lucide-react';
 
 const projects = [
   {
@@ -11,6 +13,7 @@ const projects = [
     image: 'https://picsum.photos/600/400?random=3',
     imageHint: 'communication tech',
     technologies: ['WebSocket', 'Java', 'React', 'Redis', 'Tailwind CSS'],
+    link: 'https://conversa-ai-f0159c51.base44.app/',
   },
 ];
 
@@ -23,33 +26,37 @@ export default function Projects() {
         </h2>
         <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
           {projects.map((project, index) => (
-            <Card 
-              key={index} 
-              className="group overflow-hidden transition-all duration-300 hover:shadow-primary/20 hover:shadow-xl hover:-translate-y-1"
-            >
-              <CardContent className="p-0">
-                <div className="relative aspect-video">
-                  <Image
-                    src={project.image}
-                    alt={project.title}
-                    data-ai-hint={project.imageHint}
-                    fill
-                    className="object-cover transition-transform duration-500 ease-out group-hover:scale-105"
-                  />
-                </div>
-              </CardContent>
-              <CardHeader>
-                <CardTitle>{project.title}</CardTitle>
-                <CardDescription>{project.description}</CardDescription>
-              </CardHeader>
-              <CardContent>
-                <div className="flex flex-wrap gap-2">
-                  {project.technologies.map((tech) => (
-                    <Badge key={tech} variant="secondary">{tech}</Badge>
-                  ))}
-                </div>
-              </CardContent>
-            </Card>
+            <Link href={project.link || '#'} key={index} target="_blank" rel="noopener noreferrer" className="block">
+              <Card 
+                className="group overflow-hidden transition-all duration-300 hover:shadow-primary/20 hover:shadow-xl hover:-translate-y-1 h-full flex flex-col"
+              >
+                <CardContent className="p-0">
+                  <div className="relative aspect-video">
+                    <Image
+                      src={project.image}
+                      alt={project.title}
+                      data-ai-hint={project.imageHint}
+                      fill
+                      className="object-cover transition-transform duration-500 ease-out group-hover:scale-105"
+                    />
+                  </div>
+                </CardContent>
+                <CardHeader className="flex-grow">
+                  <CardTitle className="flex items-center justify-between">
+                    {project.title}
+                    <ArrowUpRight className="w-5 h-5 text-muted-foreground group-hover:text-primary transition-colors" />
+                  </CardTitle>
+                  <CardDescription>{project.description}</CardDescription>
+                </CardHeader>
+                <CardContent>
+                  <div className="flex flex-wrap gap-2">
+                    {project.technologies.map((tech) => (
+                      <Badge key={tech} variant="secondary">{tech}</Badge>
+                    ))}
+                  </div>
+                </CardContent>
+              </Card>
+            </Link>
           ))}
         </div>
       </div>
