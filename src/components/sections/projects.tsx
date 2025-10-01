@@ -10,8 +10,8 @@ const projects = [
   {
     title: 'Real-time Chat App',
     description: 'A web-based chat application that enables users to communicate in real-time through public and private channels, featuring typing indicators and online statuses.',
-    image: 'https://picsum.photos/600/400?random=3',
-    imageHint: 'communication tech',
+    image: 'https://picsum.photos/seed/ai-chat/600/400',
+    imageHint: 'artificial intelligence',
     technologies: ['WebSocket', 'Java', 'React', 'Redis', 'Tailwind CSS'],
     link: 'https://conversa-ai-f0159c51.base44.app/',
   },
@@ -36,7 +36,8 @@ export default function Projects() {
                       src={project.image}
                       alt={project.title}
                       data-ai-hint={project.imageHint}
-                      fill
+                      width={600}
+                      height={400}
                       className="object-cover transition-transform duration-500 ease-out group-hover:scale-105"
                     />
                   </div>
