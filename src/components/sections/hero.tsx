@@ -5,7 +5,7 @@ import { useState, useEffect } from 'react';
 import Link from 'next/link';
 import Image from 'next/image';
 import { Button } from '@/components/ui/button';
-import { ArrowRight } from 'lucide-react';
+import { ArrowRight, Mail } from 'lucide-react';
 import AnimatedSection from '../animated-section';
 import { cn } from '@/lib/utils';
 
@@ -53,11 +53,17 @@ export default function Hero() {
         <AnimatedSection as="p" className="max-w-3xl mx-auto text-lg md:text-xl text-muted-foreground mb-8 transition-all duration-1000 ease-out delay-300">
           Crafting high-performance digital experiences from server to screen with code.
         </AnimatedSection>
-        <AnimatedSection as="div" className="transition-all duration-1000 ease-out delay-500">
+        <AnimatedSection as="div" className="flex flex-col sm:flex-row items-center justify-center gap-4 transition-all duration-1000 ease-out delay-500">
           <Link href="#projects">
             <Button size="lg" className="group">
               View My Work
               <ArrowRight className="w-5 h-5 ml-2 group-hover:translate-x-1 transition-transform" />
+            </Button>
+          </Link>
+          <Link href="#contact">
+            <Button size="lg" variant="outline" className="group">
+              Contact Me
+              <Mail className="w-5 h-5 ml-2 group-hover:animate-pulse" />
             </Button>
           </Link>
         </AnimatedSection>
