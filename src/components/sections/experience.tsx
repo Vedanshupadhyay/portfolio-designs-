@@ -13,14 +13,6 @@ const experiences = [
     logo: 'https://www.google.com/images/branding/googlelogo/1x/googlelogo_color_272x92dp.png',
     alt: 'Google Logo'
   },
-   {
-    role: 'AI Skills House Ambassador',
-    company: 'AI Skills House',
-    period: '2024 - Present',
-    description: 'Advocating for AI education and skill development. Helping to build a community of AI enthusiasts and learners through online and offline events.',
-    logo: 'https://img.freepik.com/free-vector/robotic-artificial-intelligence-ai-chatbot-assistant-online-customer-support-technology_3482-9519.jpg',
-    alt: 'AI Skills House Logo'
-  },
 ];
 
 export default function Experience() {

@@ -15,14 +15,6 @@ const projects = [
     technologies: ['WebSocket', 'Java', 'React', 'Redis', 'Tailwind CSS'],
     link: 'https://conversa-ai-f0159c51.base44.app/',
   },
-  {
-    title: 'AI-Powered Customer Support Chatbot',
-    description: 'A sophisticated chatbot designed to handle customer inquiries, resolve issues, and provide information, leveraging natural language processing to understand and respond to user needs effectively.',
-    image: 'https://img.freepik.com/free-photo/glowing-lines-human-heart-3d-shape-dark-background-generative-ai_191095-1435.jpg',
-    imageHint: 'AI chatbot',
-    technologies: ['Python', 'TensorFlow', 'Flask', 'React'],
-    link: '#',
-  },
 ];
 
 export default function Projects() {
