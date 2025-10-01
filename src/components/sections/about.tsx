@@ -13,7 +13,7 @@ export default function About() {
           <div className="md:col-span-2">
             <div className="relative aspect-square">
               <Image
-                src="https://picsum.photos/seed/6/800/800"
+                src="https://i.postimg.cc/YChKcSTY/IMG-20250903-214054.jpg"
                 alt="Profile picture of Vedansh Upadhyay"
                 width={800}
                 height={800}
